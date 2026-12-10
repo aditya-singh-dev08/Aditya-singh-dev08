@@ -23,15 +23,18 @@
 
 ---
 
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aditya-singh-dev08&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-singh-dev08&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aditya-singh-dev08&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-singh-dev08&layout=compact&theme=tokyonight" height="165"/>
 </p>
 
 ## 🔥 My GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aditya-singh-dev08&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=aditya-singh-dev08&theme=tokyonight" height="165"/>
 </p>
