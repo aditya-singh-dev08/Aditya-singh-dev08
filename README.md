@@ -56,9 +56,14 @@ A Flutter-based application designed to help students track college buses.
 
 ---
 
+
 ## 📫 Connect With Me
 
-- 💻 GitHub: [aditya-singh-dev08](https://github.com/aditya-singh-dev08)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/singh-aadi-56a52b32b/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/aditya-singh-dev08)
+
+⭐ Thanks for visiting my profile!
 
 ---
 
